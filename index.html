@@ -5,28 +5,37 @@
 <title>Mercan Ölçek · Software Portfolio</title>
 <style>
 *{box-sizing:border-box}
-body{margin:auto;max-width:960px;padding:min(4vw,48px) min(6vw,54px);color:#162d34;background:#faf9f4;font:17px/1.55 system-ui}
-header,nav{display:flex;align-items:center;justify-content:space-between;gap:1em;flex-wrap:wrap}
-header{border-bottom:1px solid;padding-bottom:18px}
-b,h2,small{font: bold 14px monospace;letter-spacing:.08em;color:#00685d}
-button{border:0;border-radius:30px;padding:12px 20px;background:#16363b;color:white;cursor:pointer}
-h1{font:normal clamp(44px,9vw,96px)/1 Georgia;letter-spacing:-.05em;margin:55px 0 22px}
-a{color:inherit;text-decoration-color:#009984;text-underline-offset:5px;overflow-wrap:anywhere}
-nav{justify-content:flex-start;font-size:15px}
-section{margin:45px 0}
-.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-article{display:flex;flex-direction:column;gap:18px;padding:clamp(20px,3vw,30px);border-radius:18px;background:#103943;color:white;break-inside:avoid}
-h3{margin:0;font-size:clamp(24px,3.3vw,32px);letter-spacing:-.04em;line-height:1.2}
-p{margin:5px 0;color:#445960}
-article p{margin:0;color:#e0edec}
-article a{margin-top:auto;color:#94ead7;font-size:15px;text-decoration-color:currentColor}
-@media screen and (max-width:740px){.projects{grid-template-columns:1fr}}
-ul{padding-left:1.2em;color:#445960}
-li+li{margin-top:6px}
-section{break-inside:avoid}
-@media print{body{background:white;padding:0;font-size:11pt}button{display:none}h1{font-size:40pt;margin:20px 0}section{margin:12px 0}article{background:none;color:inherit;padding:8px 0;gap:8px}article p,article a{color:inherit}h3{font-size:18pt}}
+body{--bg:#0f172a;--card:#1b2639;--ink:#f5f7ff;--text:#becadd;--link:#8adbea;margin:0 auto;max-width:1060px;padding:0 5% 48px;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+body.light{--bg:#f6f8fc;--card:white;--ink:#141d34;--text:#35405a;--link:#005a78}
+header,nav{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+header{padding:20px 0;border-bottom:1px solid #8796af44}
+header strong{margin-right:auto;font-size:21px}
+button{background:var(--card);color:inherit;border:none;padding:11px 14px;border-radius:8px;cursor:pointer;font-weight:bold}
+button:last-child{background:linear-gradient(110deg,#c60061,#8121c7);color:white}
+h1,h2,h3{letter-spacing:-.035em;line-height:1.15;margin:0 0 18px}
+h1{font-size:clamp(38px,7vw,70px);margin:44px 0 14px}
+a{color:var(--link);text-decoration:none;font-weight:600}
+a:hover{text-decoration:underline}
+section{margin-top:44px;break-inside:avoid}
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+article,.panel{background:var(--card);border-radius:14px;padding:24px}
+article{display:flex;flex-direction:column;overflow:hidden}
+svg{width:calc(100% + 48px);margin:-24px -24px 22px}
+h3{font-size:26px}
+p,ul{color:var(--text);font:15px/1.65 ui-monospace,monospace;margin:0}
+p{margin-bottom:20px}
+ul{padding-left:20px}
+li+li{margin-top:10px}
+article a{margin-top:auto}
+@media(max-width:740px){.projects{grid-template-columns:1fr}nav{font-size:14px}header{gap:8px}}
+@media print{body,body.light{--bg:white;--ink:black;--card:white;--text:black;--link:black;padding:0}header,svg{display:none}section,h1{margin-top:20px}article,.panel{padding:0}p,ul{font:11pt/1.4 system-ui}}
 </style>
-<header style="justify-content:flex-end"><button onclick="window.print()">Print / Save as PDF</button></header>
+<body>
+<header>
+<strong>MÖ</strong>
+<button id="mode" onclick="this.textContent=document.body.classList.toggle('light')?'Dark mode':'Light mode'">Light mode</button>
+<button onclick="window.print()">Print / Save as PDF</button>
+</header>
 <main>
 <h1>Mercan Ölçek</h1>
 <nav style="margin-top:18px">
@@ -34,31 +43,43 @@ section{break-inside:avoid}
 <a href="https://gitlab.com/caky4546">GitLab / caky4546 ↗</a>
 </nav>
 <section>
-<h2>Experience</h2>
-<h3>Plaza Cubes</h3>
-<ul>
-<li>Converted YAML files for the wifi.plazacubes.com service into SQL scripts.</li>
-<li>Configured the HTML for the plazacubes.com website.</li>
-</ul>
-</section>
-<section>
 <h2>Recent Projects</h2>
 <div class="projects">
 <article>
+<svg viewBox="0 0 240 110" aria-hidden="true">
+<defs><linearGradient id="MegaGigaWhat" x2="1" y2="1"><stop stop-color="#5830bb"/><stop offset="1" stop-color="#ed508a"/></linearGradient></defs>
+<rect width="240" height="110" fill="url(#MegaGigaWhat)"/>
+<g fill="none" stroke="white" opacity=".16"><circle cx="120" cy="55" r="43"/><circle cx="120" cy="55" r="55"/><circle cx="120" cy="55" r="67"/><circle cx="120" cy="55" r="79"/><circle cx="120" cy="55" r="91"/><circle cx="120" cy="55" r="103"/><circle cx="120" cy="55" r="115"/><circle cx="120" cy="55" r="127"/><circle cx="120" cy="55" r="139"/></g>
+<g transform="translate(60 5) scale(.5)"><path d="M85 62v76m-29-29 29 29 29-29M155 138V62m-29 29 29-29 29 29" fill="none" stroke="white" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
 <h3>MegaGigaWhat</h3>
 <p>I built a calculator that estimates download and upload times. Change the file size or connection speed to see the estimate update instantly. For example, transferring 1 TB at a steady 100 Mbps takes about 22 hours and 13 minutes.</p>
 <a href="https://github.com/MercanOlcek/megagigawhat">View MegaGigaWhat on GitHub ↗</a>
 </article>
 <article>
+<svg viewBox="0 0 240 110" aria-hidden="true">
+<defs><linearGradient id="GolMail" x2="1" y2="1"><stop stop-color="#096d99"/><stop offset="1" stop-color="#5b41d6"/></linearGradient></defs>
+<rect width="240" height="110" fill="url(#GolMail)"/>
+<g fill="none" stroke="white" opacity=".16"><circle cx="120" cy="55" r="43"/><circle cx="120" cy="55" r="55"/><circle cx="120" cy="55" r="67"/><circle cx="120" cy="55" r="79"/><circle cx="120" cy="55" r="91"/><circle cx="120" cy="55" r="103"/><circle cx="120" cy="55" r="115"/><circle cx="120" cy="55" r="127"/><circle cx="120" cy="55" r="139"/></g>
+<g transform="translate(60 5) scale(.5)"><path d="M68 62h104q10 0 10 10v56q0 10-10 10H68q-10 0-10-10V72q0-10 10-10ZM60 68l60 41 60-41" fill="none" stroke="white" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
 <h3>GolMail</h3>
 <p>I built GolMail to keep an eye on Gmail while working in the terminal. It opens with the 15 most recent messages and plays a sound when new mail arrives. If a message matches a keyword you choose, GolMail shows the sender and subject at the top of the screen.</p>
 <a href="https://github.com/MercanOlcek/GOLMAIL">View GolMail on GitHub ↗</a>
 </article>
 </div>
 </section>
-<section>
+<section class="panel">
 <h2>My Websites</h2>
 <a href="https://megagigawhat-git-master-acme-7443.vercel.app/">MegaGigaWhat — Transfer Time Calculator ↗</a>
 </section>
+<section class="panel">
+<h2>Experience</h2>
+<ul>
+<li>I converted YAML files into SQL scripts for Plaza Cubes’ Wi-Fi service (wifi.plazacubes.com).</li>
+<li>I configured the HTML for the Plaza Cubes website (plazacubes.com).</li>
+</ul>
+</section>
 </main>
+</body>
 </html>
