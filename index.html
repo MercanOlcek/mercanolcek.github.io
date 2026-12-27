@@ -14,17 +14,16 @@ h1{font:normal clamp(44px,9vw,96px)/1 Georgia;letter-spacing:-.05em;margin:55px 
 a{color:inherit;text-decoration-color:#009984;text-underline-offset:5px;overflow-wrap:anywhere}
 nav{justify-content:flex-start;font-size:15px}
 section{margin:45px 0}
-article{border-top:1px solid #bacac6;padding:18px 0;break-inside:avoid}
-h3,p{margin:5px 0}
-p{color:#445960;overflow-wrap:anywhere}
-@media print{body{background:white;padding:0;font-size:11pt}button,#status{display:none}h1{font-size:40pt;margin:20px 0}section{margin:20px 0}article{padding:9px 0}}
-.feature{background:#103943;color:white;border-radius:18px;padding:clamp(20px,4vw,38px);position:relative;overflow:hidden}
-.feature:after{content:"";position:absolute;right:-70px;top:-75px;width:260px;height:260px;border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 8px,#74efd644 9px 10px);pointer-events:none}
-article h3{font-size:clamp(24px,5vw,42px);letter-spacing:-.04em}
-.feature a{position:relative;z-index:1}
+.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+article{display:flex;flex-direction:column;gap:18px;padding:clamp(20px,3vw,30px);border-radius:18px;background:#103943;color:white;break-inside:avoid}
+h3{margin:0;font-size:clamp(24px,3.3vw,32px);letter-spacing:-.04em;line-height:1.2}
+p{margin:5px 0;color:#445960}
+article p{margin:0;color:#e0edec}
+article a{margin-top:auto;color:#94ead7;font-size:15px;text-decoration-color:currentColor}
+@media screen and (max-width:740px){.projects{grid-template-columns:1fr}}
 .languages{padding:10px 0;border-bottom:1px solid #bacac6}
 strong{display:inline-block;min-width:38%;color:#162d34}
-@media print{.feature{padding:0;background:none;color:inherit}.feature h2{color:inherit}.feature:after{display:none}article h3{font-size:18pt}section{margin:12px 0}}
+@media print{body{background:white;padding:0;font-size:11pt}button{display:none}h1{font-size:40pt;margin:20px 0}section{margin:12px 0}article{background:none;color:inherit;padding:8px 0;gap:8px}article p,article a{color:inherit}h3{font-size:18pt}}
 </style>
 <header style="justify-content:flex-end"><button onclick="window.print()">Print / Save as PDF</button></header>
 <main>
@@ -36,16 +35,18 @@ strong{display:inline-block;min-width:38%;color:#162d34}
 </nav>
 <section>
 <h2>Recent Projects</h2>
-<article class="feature">
+<div class="projects">
+<article>
 <h3>MegaGigaWhat</h3>
-<div>I built a calculator that estimates download and upload times. Change the file size or connection speed to see the estimate update instantly. For example, transferring 1 TB at a steady 100 Mbps takes about 22 hours and 13 minutes.</div>
-<br><a href="https://github.com/MercanOlcek/megagigawhat">View MegaGigaWhat on GitHub ↗</a>
+<p>I built a calculator that estimates download and upload times. Change the file size or connection speed to see the estimate update instantly. For example, transferring 1 TB at a steady 100 Mbps takes about 22 hours and 13 minutes.</p>
+<a href="https://github.com/MercanOlcek/megagigawhat">View MegaGigaWhat on GitHub ↗</a>
 </article>
-<article style="margin-top:24px">
+<article>
 <h3>GolMail</h3>
 <p>I built GolMail to keep an eye on Gmail while working in the terminal. It opens with the 15 most recent messages and plays a sound when new mail arrives. If a message matches a keyword you choose, GolMail shows the sender and subject at the top of the screen.</p>
 <a href="https://github.com/MercanOlcek/GOLMAIL">View GolMail on GitHub ↗</a>
 </article>
+</div>
 </section>
 <section>
 <h2>Technical Skills</h2>
