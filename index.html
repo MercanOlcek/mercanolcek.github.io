@@ -46,6 +46,24 @@ h3{font-size:17pt}
 article,section+section{padding:10px 0}
 .projects,p,ul{margin:8px 0}
 }
+@media screen{
+.skills{display:flex;flex-wrap:wrap;align-items:flex-start;gap:12px;margin-top:24px}
+.skill{max-width:100%;min-width:0}
+.skill button{display:flex;align-items:center;gap:12px;text-align:left;font-weight:600;font-size:15px;line-height:1.4;max-width:100%;padding:11px 17px;border:1px solid var(--accent);border-radius:28px}
+.skill button[aria-expanded]::after{content:"+";font:20px/1 system-ui}
+.skill button:hover,.skill button[aria-expanded=true]{background:var(--accent);color:var(--paper)}
+.skill button[aria-expanded=true]::after{content:"−"}
+.skill button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.skill button[aria-expanded=false]+div{display:none}
+.skill div{display:flex;gap:6px;flex-wrap:wrap;margin:9px 0;max-width:340px}
+.skill span{background:color-mix(in srgb,var(--accent) 12%,var(--paper));color:var(--ink);padding:5px 12px;border-radius:18px;font-size:14px}
+}
+@media print{
+.skill button{display:inline;color:black;font-weight:bold;font-size:inherit;padding:0}
+.skill button::after{content:" — "}
+.skill div{display:inline}
+.skill span+span::before{content:", "}
+}
 </style>
 <body>
 <aside>
@@ -100,18 +118,37 @@ article,section+section{padding:10px 0}
 </section>
 <section id="skills">
 <h2>Skills</h2>
-<ul>
-<li><strong>Programming Languages</strong> — Go (Golang), Python, Java, JavaScript (JS)</li>
-<li><strong>Frontend</strong> — HTML, CSS, React</li>
-<li><strong>Python Frameworks</strong> — Django, Flask</li>
-<li><strong>Object-Oriented Programming (OOP)</strong> — Java, Python</li>
-<li><strong>Data Processing</strong> — HTML and text parsing</li>
-<li><strong>Database Development</strong> — SQL Queries, SQLite Table Design</li>
-<li><strong>Database Tools</strong> — sqlc</li>
-<li><strong>API Documentation</strong> — Swagger</li>
-<li><strong>AI</strong> — Retrieval-Augmented Generation (RAG) with Python</li>
-<li><strong>Linux</strong> — CLI and system commands (Debian, Ubuntu, Fedora)</li>
-</ul>
+<div class="skills">
+<div class="skill"><button type="button" aria-controls="skill-0">Programming Languages</button>
+<div id="skill-0"><span>Go (Golang)</span><span>Python</span><span>Java</span><span>JavaScript (JS)</span></div></div>
+<div class="skill"><button type="button" aria-controls="skill-1">Frontend</button>
+<div id="skill-1"><span>HTML</span><span>CSS</span><span>React</span></div></div>
+<div class="skill"><button type="button" aria-controls="skill-2">Python Frameworks</button>
+<div id="skill-2"><span>Django</span><span>Flask</span></div></div>
+<div class="skill"><button type="button" aria-controls="skill-3">Object-Oriented Programming (OOP)</button>
+<div id="skill-3"><span>Java</span><span>Python</span></div></div>
+<div class="skill"><button type="button" aria-controls="skill-4">Data Processing</button>
+<div id="skill-4"><span>HTML and text parsing</span></div></div>
+<div class="skill"><button type="button" aria-controls="skill-5">Database Development</button>
+<div id="skill-5"><span>SQL Queries</span><span>SQLite Table Design</span></div></div>
+<div class="skill"><button type="button" aria-controls="skill-6">Database Tools</button>
+<div id="skill-6"><span>sqlc</span></div></div>
+<div class="skill"><button type="button" aria-controls="skill-7">API Documentation</button>
+<div id="skill-7"><span>Swagger</span></div></div>
+<div class="skill"><button type="button" aria-controls="skill-8">AI</button>
+<div id="skill-8"><span>Retrieval-Augmented Generation (RAG) with Python</span></div></div>
+<div class="skill"><button type="button" aria-controls="skill-9">Linux</button>
+<div id="skill-9"><span>CLI and system commands (Debian, Ubuntu, Fedora)</span></div></div>
+</div>
+<script>
+for (const button of document.querySelectorAll('.skill button')) {
+  button.setAttribute('aria-expanded', 'false');
+  button.addEventListener('click', () => {
+    const open = button.getAttribute('aria-expanded') === 'true';
+    button.setAttribute('aria-expanded', String(!open));
+  });
+}
+</script>
 </section>
 <section id="education">
 <h2>Education</h2>
