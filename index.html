@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mercan Ölçek · Yazılım portföyü</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:960px;padding:min(4vw,48px) min(6vw,54px);color:#162d34;background:#faf9f4;font:17px/1.55 system-ui}
+header,nav{display:flex;align-items:center;justify-content:space-between;gap:1em;flex-wrap:wrap}
+header{border-bottom:1px solid;padding-bottom:18px}
+b,h2,small{font: bold 14px monospace;letter-spacing:.08em;color:#00685d}
+button{border:0;border-radius:30px;padding:12px 20px;background:#16363b;color:white;cursor:pointer}
+h1{font:normal clamp(44px,9vw,96px)/1 Georgia;letter-spacing:-.05em;margin:55px 0 22px}
+a{color:inherit;text-decoration-color:#009984;text-underline-offset:5px;overflow-wrap:anywhere}
+nav{justify-content:flex-start;font-size:15px}
+section{margin:45px 0}
+article{border-top:1px solid #bacac6;padding:18px 0;break-inside:avoid}
+h3,p{margin:5px 0}
+p{color:#445960;overflow-wrap:anywhere}
+@media print{body{background:white;padding:0;font-size:11pt}button,#status{display:none}h1{font-size:40pt;margin:20px 0}section{margin:20px 0}article{padding:9px 0}}
+.feature{background:#103943;color:white;border-radius:18px;padding:clamp(20px,4vw,38px);position:relative;overflow:hidden}
+.feature:after{content:"";position:absolute;right:-70px;top:-75px;width:260px;height:260px;border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 8px,#74efd644 9px 10px);pointer-events:none}
+.feature h2{color:#94ead7}
+.feature h3{font-size:clamp(24px,5vw,42px);letter-spacing:-.04em}
+.feature a{position:relative;z-index:1}
+#status{font-size:14px}
+#skills p:before{content:"Proje dilleri";display:inline-block;min-width:38%;font-weight:bold;color:#162d34}
+#skills p,.tools{padding:10px 0;border-bottom:1px solid #bacac6}
+strong{display:inline-block;min-width:38%;color:#162d34}
+@media print{.feature{padding:0;background:none;color:inherit}.feature h2{color:inherit}.feature:after{display:none}.feature h3{font-size:18pt}section{margin:12px 0}}
+</style>
+<header><b>PYTHON GELİŞTİRİCİ</b><button onclick="window.print()">Yazdır / PDF kaydet</button></header>
+<main>
+<h1>Mercan Ölçek</h1>
+<p>Python ile günlük işleri kolaylaştıran terminal araçları ve web uygulamaları geliştiriyorum.</p>
+<nav style="margin-top:18px">
+<a href="https://github.com/MercanOlcek">GitHub / MercanOlcek ↗</a>
+<a href="https://gitlab.com/caky4546">GitLab / caky4546 ↗</a>
+</nav>
+<section class="feature">
+<h2>01 / PYTHON · TERMİNAL</h2>
+<h3>GolMail</h3>
+<div>Gmail gelen kutusunu terminalden takip etmek için bir araç geliştirdim. Yeni iletileri sesle bildiriyor. Belirlenen anahtar kelimelerle eşleşen iletilerin gönderenini ve konusunu ekranın üstünde gösteriyor.</div>
+<br><a href="https://github.com/MercanOlcek/GOLMAIL">Kaynak kodu ↗</a>
+</section>
+<section>
+<h2>02 / PYTHON · STREAMLIT</h2>
+<h3>MegaGigaWhat</h3>
+<p>1 TB veriyi 100 Mbit/s hızla aktarmak ne kadar sürer? Bu soruyu yanıtlamak için bir web uygulaması geliştirdim. Dosya boyutu veya bağlantı hızı değiştiğinde tahmini aktarım süresini anında hesaplıyor.</p>
+<a href="https://github.com/MercanOlcek/megagigawhat">Kaynak kodu ↗</a>
+</section>
+<section>
+<h2>TEKNİK YETKİNLİKLER</h2>
+<div class="tools"><strong>Diller</strong> Python · HTML · CSS</div>
+<div class="tools"><strong>Araçlar</strong> Streamlit · Git · GitHub · GitLab</div>
+</section>
+</main>
+</html>
