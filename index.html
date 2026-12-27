@@ -20,16 +20,13 @@ p{color:#445960;overflow-wrap:anywhere}
 @media print{body{background:white;padding:0;font-size:11pt}button,#status{display:none}h1{font-size:40pt;margin:20px 0}section{margin:20px 0}article{padding:9px 0}}
 .feature{background:#103943;color:white;border-radius:18px;padding:clamp(20px,4vw,38px);position:relative;overflow:hidden}
 .feature:after{content:"";position:absolute;right:-70px;top:-75px;width:260px;height:260px;border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 8px,#74efd644 9px 10px);pointer-events:none}
-.feature h2{color:#94ead7}
-.feature h3{font-size:clamp(24px,5vw,42px);letter-spacing:-.04em}
+article h3{font-size:clamp(24px,5vw,42px);letter-spacing:-.04em}
 .feature a{position:relative;z-index:1}
-#status{font-size:14px}
-#skills p:before{content:"Project languages";display:inline-block;min-width:38%;font-weight:bold;color:#162d34}
-#skills p,.tools{padding:10px 0;border-bottom:1px solid #bacac6}
+.languages{padding:10px 0;border-bottom:1px solid #bacac6}
 strong{display:inline-block;min-width:38%;color:#162d34}
-@media print{.feature{padding:0;background:none;color:inherit}.feature h2{color:inherit}.feature:after{display:none}.feature h3{font-size:18pt}section{margin:12px 0}}
+@media print{.feature{padding:0;background:none;color:inherit}.feature h2{color:inherit}.feature:after{display:none}article h3{font-size:18pt}section{margin:12px 0}}
 </style>
-<header><b>PYTHON DEVELOPER</b><button onclick="window.print()">Print / Save as PDF</button></header>
+<header style="justify-content:flex-end"><button onclick="window.print()">Print / Save as PDF</button></header>
 <main>
 <h1>Mercan Ölçek</h1>
 <p>I build Python command-line tools and web apps that simplify everyday tasks.</p>
@@ -37,22 +34,22 @@ strong{display:inline-block;min-width:38%;color:#162d34}
 <a href="https://github.com/MercanOlcek">GitHub / MercanOlcek ↗</a>
 <a href="https://gitlab.com/caky4546">GitLab / caky4546 ↗</a>
 </nav>
-<section class="feature">
-<h2>01 / PYTHON · TERMINAL</h2>
-<h3>GolMail</h3>
-<div>I built GolMail to monitor Gmail from the terminal. It plays a sound when new mail arrives and displays the sender and subject at the top of the screen when a message matches your keywords.</div>
-<br><a href="https://github.com/MercanOlcek/GOLMAIL">View source code ↗</a>
-</section>
 <section>
-<h2>02 / PYTHON · STREAMLIT</h2>
+<h2>Recent Projects</h2>
+<article class="feature">
 <h3>MegaGigaWhat</h3>
-<p>How long does it take to transfer 1 TB at 100 Mbps? I built a web app that estimates transfer time and updates the result as you adjust the file size or connection speed.</p>
-<a href="https://github.com/MercanOlcek/megagigawhat">View source code ↗</a>
+<div>I built a calculator that estimates download and upload times. Change the file size or connection speed to see the estimate update instantly. For example, transferring 1 TB at a steady 100 Mbps takes about 22 hours and 13 minutes.</div>
+<br><a href="https://github.com/MercanOlcek/megagigawhat">View MegaGigaWhat on GitHub ↗</a>
+</article>
+<article style="margin-top:24px">
+<h3>GolMail</h3>
+<p>I built GolMail to keep an eye on Gmail while working in the terminal. It opens with the 15 most recent messages and plays a sound when new mail arrives. If a message matches a keyword you choose, GolMail shows the sender and subject at the top of the screen.</p>
+<a href="https://github.com/MercanOlcek/GOLMAIL">View GolMail on GitHub ↗</a>
+</article>
 </section>
 <section>
-<h2>TECHNICAL SKILLS</h2>
-<div class="tools"><strong>Languages</strong> Python · HTML · CSS</div>
-<div class="tools"><strong>Tools</strong> Streamlit · Git · GitHub · GitLab</div>
+<h2>Technical Skills</h2>
+<div class="languages"><strong>Languages</strong> Python · HTML · CSS</div>
 </section>
 </main>
 </html>
