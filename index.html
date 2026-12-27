@@ -61,7 +61,6 @@ article,section+section{padding:10px 0}
 .skill button+div{display:grid;grid-template-rows:1fr;transition:grid-template-rows .36s cubic-bezier(.2,.75,.3,1),visibility .36s}
 .skill button[aria-expanded=false]+div{grid-template-rows:0fr;visibility:hidden}
 .tags{overflow:hidden;display:flex;flex-wrap:wrap;gap:7px;padding-inline:6px}
-.tags p{flex-basis:100%;margin:4px 3px 6px;font-size:15px;line-height:1.6}
 .tags::before{content:"";flex-basis:100%;height:5px}
 .skill span{background:color-mix(in srgb,var(--tint) 12%,var(--paper));color:var(--ink);padding:6px 13px;border-radius:18px;font-size:14px;line-height:1.5}
 .skill button[aria-expanded=true]+div span{animation:pop .32s .05s both}
@@ -75,7 +74,6 @@ article,section+section{padding:10px 0}
 @media print{
 #skills{break-inside:auto}
 .skill{break-inside:avoid}
-.skill p{margin:0 0 6pt;font-size:10pt}
 .skill button{display:inline;color:black;font-weight:bold;font-size:inherit;padding:0}
 .skill button::after{content:" — "}
 .skill div{display:inline}
@@ -135,28 +133,28 @@ article,section+section{padding:10px 0}
 </section>
 <section id="skills">
 <h2>Skills</h2>
-<p>My projects range from a Python inbox monitor to a transfer time calculator. I’ve also worked with SQLite to convert YAML files into queryable data.</p>
+
 <div class="skills">
 <div class="skill"><button type="button" aria-controls="skill-0">Programming Languages</button>
-<div id="skill-0"><div class="tags"><span>Go (Golang)</span><span>Python</span><span>Java</span><span>JavaScript (JS)</span><p>I built GolMail in Python to monitor Gmail from the terminal and flag messages that match selected keywords.</p></div></div></div>
+<div id="skill-0"><div class="tags"><span>Go (Golang)</span><span>Python</span><span>Java</span><span>JavaScript (JS)</span></div></div></div>
 <div class="skill"><button type="button" aria-controls="skill-1">Frontend</button>
-<div id="skill-1"><div class="tags"><span>HTML</span><span>CSS</span><span>React</span><p>I use HTML and CSS for page structure and layout, and React for interactive components that respond to user input.</p></div></div></div>
+<div id="skill-1"><div class="tags"><span>HTML</span><span>CSS</span><span>React</span></div></div></div>
 <div class="skill"><button type="button" aria-controls="skill-2">Python Frameworks</button>
-<div id="skill-2"><div class="tags"><span>Django</span><span>Flask</span><p>I use Flask to connect URLs to Python functions and Django to organize views, templates and data models.</p></div></div></div>
+<div id="skill-2"><div class="tags"><span>Django</span><span>Flask</span></div></div></div>
 <div class="skill"><button type="button" aria-controls="skill-3">Object-Oriented Programming (OOP)</button>
-<div id="skill-3"><div class="tags"><span>Java</span><span>Python</span><p>I group related data and behavior into classes and use methods to define how objects interact.</p></div></div></div>
+<div id="skill-3"><div class="tags"><span>Java</span><span>Python</span></div></div></div>
 <div class="skill"><button type="button" aria-controls="skill-4">Data Processing</button>
-<div id="skill-4"><div class="tags"><span>HTML and text parsing</span><p>I extract fields from HTML and plain text, then organize the results into structured records.</p></div></div></div>
+<div id="skill-4"><div class="tags"><span>HTML and text parsing</span></div></div></div>
 <div class="skill"><button type="button" aria-controls="skill-5">Database Development</button>
-<div id="skill-5"><div class="tags"><span>SQL Queries</span><span>SQLite Table Design</span><p>I converted existing YAML files into a SQLite database for the Plaza Cubes Wi-Fi service.</p></div></div></div>
+<div id="skill-5"><div class="tags"><span>SQL Queries</span><span>SQLite Table Design</span></div></div></div>
 <div class="skill"><button type="button" aria-controls="skill-6">Database Tools</button>
-<div id="skill-6"><div class="tags"><span>sqlc</span><p>I use sqlc to generate type-safe Go functions from SQL queries and database schemas.</p></div></div></div>
+<div id="skill-6"><div class="tags"><span>sqlc</span></div></div></div>
 <div class="skill"><button type="button" aria-controls="skill-7">API Documentation</button>
-<div id="skill-7"><div class="tags"><span>Swagger</span><p>I use Swagger to describe API endpoints, their parameters and the responses clients can expect.</p></div></div></div>
+<div id="skill-7"><div class="tags"><span>Swagger</span></div></div></div>
 <div class="skill"><button type="button" aria-controls="skill-8">AI &amp; Information Retrieval</button>
-<div id="skill-8"><div class="tags"><span>Python</span><span>Retrieval-Augmented Generation (RAG)</span><p>I use Python to retrieve relevant passages from documents and provide them to a language model as context for its answer.</p></div></div></div>
+<div id="skill-8"><div class="tags"><span>Python</span><span>Retrieval-Augmented Generation (RAG)</span></div></div></div>
 <div class="skill"><button type="button" aria-controls="skill-9">Linux Command Line</button>
-<div id="skill-9"><div class="tags"><span>Debian</span><span>Ubuntu</span><span>Fedora</span><p>I use the terminal to manage files and permissions, inspect running processes and check system logs.</p></div></div></div>
+<div id="skill-9"><div class="tags"><span>Debian</span><span>Ubuntu</span><span>Fedora</span></div></div></div>
 </div>
 <script>
 for (const button of document.querySelectorAll('.skill button')) {
